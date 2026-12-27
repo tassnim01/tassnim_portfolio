@@ -1,0 +1,16 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;600&family=Fraunces:ital,wght@0,400;0,600;1,400&display=swap');
+
+:root { --bg: #FFF5F0; --text: #4A1022; --accent: #B7193B; --cherry: #B7193B; --line: #D9B6A3; --number: #B7193B; --display: 'Fraunces', Georgia, serif; --gutter: max(20px, calc((100% - 1180px) / 2)); }
+:root[data-theme='dark'] { --bg: #270810; --text: #FFF5F0; --line: #4A1022; --number: #EBC4C5; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.6 'Figtree', system-ui, sans-serif; transition: background .3s, color .3s; }
+a { color: inherit; }
+button { font: inherit; }
+:focus-visible { outline: 2px solid var(--text); outline-offset: 3px; }
+::selection { background: var(--accent); color: #FFF5F0; }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 26px; border: 1px solid transparent; border-radius: 24px 6px; font-weight: 600; text-decoration: none; transition: border-radius .3s, transform .3s; }
+.btn:hover { border-radius: 6px 24px; transform: translateY(-2px); }
+.btn--primary { background: var(--cherry); color: #FFF5F0; }
+.btn--ghost { border-color: var(--text); }
+.placeholder { min-height: 60svh; padding: 112px var(--gutter); border-top: 1px solid var(--line); scroll-margin-top: 80px; }
